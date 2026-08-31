@@ -37,6 +37,6 @@ I am interested in continuous learning, clean code, and scalable project design.
 
 GitHub: https://github.com/TomMarinAriza
 Email: tomasmarinariza@gmail.com 
-Portfolio: https://tuportafolio.com
+Portfolio: [https://tomasgamedev.vercel.app](https://tomasgamedev.vercel.app)
 
 
