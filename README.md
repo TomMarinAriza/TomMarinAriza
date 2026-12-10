@@ -59,14 +59,11 @@ I build interactive experiences and the systems behind them: gameplay mechanics,
 
 ## FEATURED QUESTS
 
-<div align="center">
-  <a href="https://github.com/TomMarinAriza/dungeon-anticheat">
-    <img width="48%" src="https://vercel.app" alt="dungeon-anticheat" />
-  </a>
-  <a href="https://github.com/TomMarinAriza/MensajeroWebRTC">
-    <img width="48%" src="https://vercel.app" alt="MensajeroWebRTC" />
-  </a>
-</div>
+## FEATURED QUESTS
+
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/pin?username=TomMarinAriza&repo=TomMarinAriza%2Fdungeon-anticheat&description_lines_count=1&disable_animations=false&theme=transparent)](https://github.com/TomMarinAriza/dungeon-anticheat)
+
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/pin?username=TomMarinAriza&repo=TomMarinAriza%2FMensajeroWebRTC&description_lines_count=3&disable_animations=false&theme=transparent)](https://github.com/TomMarinAriza/MensajeroWebRTC)
 
 ---
 
