@@ -59,28 +59,14 @@ I build interactive experiences and the systems behind them: gameplay mechanics,
 
 ## FEATURED QUESTS
 
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/TomMarinAriza/Kitsune-videogame-demo">
-      </a>
-      <sub>2D pixel-art platformer · Japanese mythology · 3 levels, tail-unlocked abilities, combat</sub>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/TomMarinAriza/dungeon-anticheat">
-      </a>
-      <sub>Unity 2022.3 · JSON save system with SHA-256 integrity check + session seed</sub>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center">
-      <a href="https://github.com/TomMarinAriza/Seguridad-App-Messenger">
-      </a>
-      <br />
-      <sub>Python · Key chain + simplified Double Ratchet, tested with pytest</sub>
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <a href="https://github.com/TomMarinAriza/dungeon-anticheat">
+    <img width="48%" src="https://vercel.app" alt="dungeon-anticheat" />
+  </a>
+  <a href="https://github.com/TomMarinAriza/MensajeroWebRTC">
+    <img width="48%" src="https://vercel.app" alt="MensajeroWebRTC" />
+  </a>
+</div>
 
 ---
 
