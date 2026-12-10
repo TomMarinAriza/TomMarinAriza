@@ -18,7 +18,7 @@
 
 | | |
 |---|---|
-| **Class** | Game Developer & Programmer |
+| **Class** | Game Developer, Programmer & Junior Researcher|
 | **Level** | Systems & Computer Engineering @ UTP (8th semester) |
 | **Main weapons** | Unity · C# |
 | **Side kits** | Godot (GDScript & C#) · C++ · Python |
