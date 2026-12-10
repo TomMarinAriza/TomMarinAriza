@@ -86,7 +86,7 @@ I build interactive experiences and the systems behind them: gameplay mechanics,
 
 ## MOST USED LANGUAGES
 
-![Lenguajes más usados](https://vercel.app)
+[![Tomas GitHub stats](https://github-stats-extended.vercel.app/api?TomMarinAriza=anuraghazra)](https://github.com/stats-organization/github-stats-extended)
 
 ---
 
