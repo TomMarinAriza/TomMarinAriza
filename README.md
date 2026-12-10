@@ -77,6 +77,7 @@ I build interactive experiences and the systems behind them: gameplay mechanics,
 - Unity gameplay & systems design
 - Game security & anti-cheat
 - Software & web development
+-  Academic Research 
 
 ---
 
