@@ -63,13 +63,11 @@ I build interactive experiences and the systems behind them: gameplay mechanics,
   <tr>
     <td width="50%" align="center">
       <a href="https://github.com/TomMarinAriza/Kitsune-videogame-demo">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=TomMarinAriza&repo=Kitsune-videogame-demo&bg_color=0D1117&title_color=B76EFF&text_color=C9D1D9&icon_color=00F0FF&border_color=30363D" alt="Asahi: Tamashii no Kitsune" />
       </a>
       <sub>2D pixel-art platformer · Japanese mythology · 3 levels, tail-unlocked abilities, combat</sub>
     </td>
     <td width="50%" align="center">
       <a href="https://github.com/TomMarinAriza/dungeon-anticheat">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=TomMarinAriza&repo=dungeon-anticheat&bg_color=0D1117&title_color=B76EFF&text_color=C9D1D9&icon_color=00F0FF&border_color=30363D" alt="dungeon-anticheat" />
       </a>
       <sub>Unity 2022.3 · JSON save system with SHA-256 integrity check + session seed</sub>
     </td>
@@ -77,7 +75,6 @@ I build interactive experiences and the systems behind them: gameplay mechanics,
   <tr>
     <td colspan="2" align="center">
       <a href="https://github.com/TomMarinAriza/Seguridad-App-Messenger">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=TomMarinAriza&repo=Seguridad-App-Messenger&bg_color=0D1117&title_color=B76EFF&text_color=C9D1D9&icon_color=00F0FF&border_color=30363D" alt="Seguridad-App-Messenger" />
       </a>
       <br />
       <sub>Python · Key chain + simplified Double Ratchet, tested with pytest</sub>
@@ -89,9 +86,7 @@ I build interactive experiences and the systems behind them: gameplay mechanics,
 
 ## MOST USED LANGUAGES
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TomMarinAriza&layout=compact&langs_count=6&hide=ShaderLab,HLSL,Jupyter%20Notebook&bg_color=0D1117&title_color=B76EFF&text_color=C9D1D9&border_color=30363D" alt="Most used languages" />
-</p>
+![Lenguajes más usados](https://vercel.app)
 
 ---
 
